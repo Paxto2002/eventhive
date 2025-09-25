@@ -1,0 +1,7 @@
+{
+  "name": "EventHive - AI-Powered Event Management",
+  "description": "A comprehensive event management and ticketing system. Users can browse and book events, while organizers can create events, manage attendees, and validate tickets via QR code scanning. Features AI-powered event description generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
